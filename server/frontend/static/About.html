@@ -1,9 +1,35 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us - Best Cars</title>
+
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/bootstrap.min.css">
+
+  <style>
+    .team-row {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 15px;
+      padding: 15px;
+    }
+    .team-row .card {
+      width: 30%;
+      min-width: 220px;
+    }
+    .team-row .card-img-top {
+      height: 250px;
+      object-fit: cover;
+    }
+  </style>
 </head>
-<div>
+
+<body>
+
   <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
     <div class="container-fluid">
       <h2 style="padding-right: 5%;">Dealerships</h2>
@@ -13,10 +39,10 @@
       <div class="collapse navbar-collapse" id="navbarText">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
+            <a class="nav-link" style="font-size: larger;" href="/">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" style="font-size: larger;" href="/about">About Us</a>
+            <a class="nav-link active" style="font-size: larger;" aria-current="page" href="/about">About Us</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a>
@@ -25,46 +51,48 @@
       </div>
     </div>
   </nav>
-  
-    <div class="card" style="width: 80%;margin: auto; margin-top:5%;">
-      <div class="banner" name="about-header">
+
+  <div class="card" style="width: 80%; margin: auto; margin-top: 5%; margin-bottom: 5%;">
+
+    <div class="banner" name="about-header">
       <h1>About Us</h1>
-        Welcome to Best Cars dealership, home to the best cars in North America. We deal in selling domestic and imported cars at reasonable prices.
-      </div>
-      <div style="display: flex;flex-direction: row; margin:auto">
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/manager.jpg" alt="Card image">
+      Welcome to Best Cars dealership, home to the best cars in North America. We deal in selling domestic and imported cars at reasonable prices.
+    </div>
+
+    <div class="team-row">
+
+      <div class="card">
+        <img class="card-img-top" src="/static/manager.jpg" alt="Sage, Sales and Marketing Manager">
         <div class="card-body">
           <p class="title">Sage</p>
-          <p>Sales & Marketing Manager</p>
+          <p>Sales &amp; Marketing Manager</p>
           <p class="card-text">Sage leads our sales and marketing team with more than 10 years of experience in the car industry. She plans our promotions, sets sales goals, and makes sure every customer receives friendly, honest service.</p>
           <p>sage@coolcardealer.com</p>
         </div>
       </div>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/executive.jpg" alt="Card image">
+      <div class="card">
+        <img class="card-img-top" src="/static/executive.jpg" alt="Avery, Sales and Marketing Executive">
         <div class="card-body">
           <p class="title">Avery</p>
-          <p>Sales & Marketing Executive</p>
-          <p class="card-text">Avery helps customers find the right car for their needs and budget. She also runs our online campaigns and special offers to bring new customers to Cool Car Dealers.</p>
+          <p>Sales &amp; Marketing Executive</p>
+          <p class="card-text">Avery helps customers find the right car for their needs and budget. She also runs our online campaigns and special offers to bring new customers to Best Cars.</p>
           <p>avery@coolcardealer.com</p>
         </div>
       </div>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/admin.jpg" alt="Card image">
+      <div class="card">
+        <img class="card-img-top" src="/static/admin.jpg" alt="Emma, Sales and Marketing Admin">
         <div class="card-body">
           <p class="title">Emma</p>
-          <p>Sales & Marketing Admin</p>
+          <p>Sales &amp; Marketing Admin</p>
           <p class="card-text">Emma keeps our sales team organized by handling bookings, paperwork, and customer records. She is often the first friendly voice customers hear when they contact us.</p>
           <p>emma@coolcardealer.com</p>
         </div>
       </div>
-    </div>
-    </div>
-    </div>
-    
-</div>
 
+    </div>
+  </div>
+
+</body>
 </html>
